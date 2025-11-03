@@ -1,0 +1,24 @@
+[
+    {
+        "timestamp": "2025-11-02 18:04:36",
+        "event": "user_registration",
+        "user_id": 101,
+        "email": "demo@example.com",
+        "ip": "unknown"
+    },
+    {
+        "timestamp": "2025-11-02 18:04:36",
+        "event": "page_view",
+        "page": "\/products",
+        "user_agent": "unknown",
+        "ip": "unknown"
+    },
+    {
+        "timestamp": "2025-11-02 18:04:37",
+        "event": "order_created",
+        "order_id": 1001,
+        "user_id": 101,
+        "amount": 1500.5,
+        "items_count": 0
+    }
+]

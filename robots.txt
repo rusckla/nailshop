@@ -1,0 +1,39 @@
+# Файл robots.txt для интернет-магазина NailShop
+# http://i967020e.beget.tech/4/NailShop/
+
+User-agent: *
+Disallow: /cart/              # Корзина покупок
+Disallow: /basket/            # Альтернативное название корзины
+Disallow: /checkout/          # Оформление заказа
+Disallow: /order/             # Страница заказа
+Disallow: /*?filter=          # Параметры фильтрации
+Disallow: /*?sort=            # Параметры сортировки
+Disallow: /*?category=        # Фильтрация по категориям
+Disallow: /*?price=           # Фильтрация по цене
+Disallow: /admin/             # Административная панель
+Disallow: /user/              # Личный кабинет
+Disallow: /private/           # Приватные данные
+
+# Разрешенные разделы
+Allow: /catalog/              # Каталог товаров
+Allow: /products/             # Страницы товаров
+Allow: /category/             # Категории товаров
+Allow: /images/               # Изображения товаров
+Allow: /$                     # Главная страница
+
+# Задержка между запросами
+Crawl-delay: 1
+
+# Специальные правила для Google
+User-agent: Googlebot
+Allow: /catalog/
+Allow: /products/
+Disallow: /search/
+
+# Правила для Яндекс
+User-agent: Yandex
+Clean-param: utm_source&utm_medium&utm_campaign /
+Crawl-delay: 2
+
+# Ссылка на карту сайта
+Sitemap: http://i967020e.beget.tech/4/NailShop/sitemap.xml

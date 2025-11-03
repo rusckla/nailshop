@@ -1,0 +1,1 @@
+{"timestamp":"2025-11-02 18:04:37","type":"slow_query","execution_time":157.62,"sql":"SELECT * FROM products WHERE category = 'cosmetics'","memory_used":0}
